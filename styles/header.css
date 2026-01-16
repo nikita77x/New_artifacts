@@ -1,0 +1,18 @@
+.header {
+    top: 0;
+    background-color: #1d2f3d;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 18px;
+    padding: 18px calc(50% - 555px);
+    position: fixed;
+    z-index: 5;
+    width: 100%;
+}
+
+.header__details {
+    background-color: transparent;
+    cursor: pointer;
+    border: none;
+}

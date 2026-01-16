@@ -1,0 +1,73 @@
+.cards {
+    background-color: #1D2F30;
+    display: flex;
+    gap: 30px;
+    padding-top: 60px;
+    padding-bottom: 57px;
+    padding-left: calc(50% - 555px);
+    padding-right: calc(50% - 555px);
+}
+
+.product {
+    border: 1px solid #0B1919;
+    max-width: 255px;
+    position: relative;
+}
+
+.product__number {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+}
+
+.product__wrapper {
+    width: 255px;
+    height: 180px;
+    background-color:#0B1919;
+    
+    /* background-size: 40% */
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+.product__wrapper_plant {
+    background-image: url('../images/plant.png');
+    
+}
+.product__container {
+    min-height: 313px;
+    display: flex;
+    flex-direction: column;
+    padding: 16px 16px 24px 16px;
+    justify-content: space-between;
+}
+
+.product__title {
+    color: white;
+    margin-bottom: 8px;
+}
+
+.product__description {
+    color: #899D9D;
+    margin-bottom: 16px;
+    font-family: 'Open Sans';
+    font-size: 16px;
+    line-height: 150%;
+    font-weight: 400;
+}
+
+.product__details {
+    border: 1px solid #bae249;
+    color: #bae249;
+    background-color: transparent;
+    padding: 10.5px 28.5px;
+    cursor: pointer;
+}
+
+.product__details:hover {
+    background-color: #BAE249;
+    color: #0B1919;
+}
+
+.product__details:focus {
+    outline: 1px solid #83A440
+}

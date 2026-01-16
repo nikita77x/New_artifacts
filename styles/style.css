@@ -1,0 +1,12 @@
+
+
+.menu__list {
+    display: flex;
+    gap: 64px;
+}
+
+.menu__link {
+    color:#FFFFFF;
+    margin-top: 67px;
+}
+

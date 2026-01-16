@@ -1,0 +1,26 @@
+.footer {}
+
+.footer__links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0B1919;
+    gap: 30px;
+    padding: 18px 0;
+}
+
+.footer__label {
+    color: #899D9D;
+    display: flex;
+    justify-content: center;
+    padding: 3px 0;
+    background-color: #1D2F30;
+}
+
+.footer__link svg {
+    fill: #899D9D;
+}
+
+.footer__link:hover svg {
+    fill: #BAE249;
+}
